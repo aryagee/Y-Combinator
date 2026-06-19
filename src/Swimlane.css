@@ -4,7 +4,12 @@
   font-size: 18px;
 }
 
-.Swimlane-dragColumn {
+.Swimlane-column {
+  padding: 0 15px;
+  width: 33.333333%;
+}
+
+.Swimlane-cards {
   height: calc(100vh - 100px);
   overflow-y: auto;
   background-color: #f5f5f5;
